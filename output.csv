@@ -1,0 +1,7 @@
+﻿S.No,Question,Answer,Source
+1,What is SmartStudy AI?,"A Streamlit-based web app where you upload study materials and ask questions answered only from those documents, using Google's Gemini models.",Sample by Claude from README (not app/Gemini output)
+2,Which file formats are supported?,"PDF, TXT, DOCX/DOC, PPTX/PPT, PNG and JPEG.",Sample by Claude from README (not app/Gemini output)
+3,How is text chunked?,"Into 1,000-character chunks with 200-character overlap using RecursiveCharacterTextSplitter.",Sample by Claude from README (not app/Gemini output)
+4,Where are the embeddings stored?,In a Chroma vector store.,Sample by Claude from README (not app/Gemini output)
+5,How are images processed?,They are sent to Gemini's vision model for OCR.,Sample by Claude from README (not app/Gemini output)
+6,Who won the last Cricket World Cup?,I couldn't find this information in the uploaded documents.,Sample by Claude from README (not app/Gemini output)
